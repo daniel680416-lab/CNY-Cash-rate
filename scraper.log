@@ -1,24 +1,24 @@
 [Scraper] 偵測到 ScraperAPI 金鑰，嘗試透過 ScraperAPI 獲取 100% 同步匯率...
 [Scraper] ScraperAPI 回應狀態碼: 200
-🎉 [Scraper] 成功透過 ScraperAPI 獲取台銀官方匯率: 現金買進=4.859, 現金賣出=5.021, 即期買入=4.926, 即期賣出=4.986
-成功解析台銀最新匯率: 現金買進=4.859, 現金賣出=5.021, 平均值=4.94，來源=bot
+🎉 [Scraper] 成功透過 ScraperAPI 獲取台銀官方匯率: 現金買進=4.846, 現金賣出=5.008, 即期買入=4.913, 即期賣出=4.973
+成功解析台銀最新匯率: 現金買進=4.846, 現金賣出=5.008, 平均值=4.93，來源=bot
 正在連線至 MongoDB Atlas...
 確保建立 date 唯一索引...
-準備寫入/更新匯率資料 (2026-12-01 07:22): {
-  date: '2026-12-01',
-  last_updated_time: '07:22',
-  timestamp: 1796080977742,
-  buy_rate: 4.859,
-  sell_rate: 5.021,
-  average_rate: 4.94,
-  spot_buy_rate: 4.926,
-  spot_sell_rate: 4.986,
-  spot_average_rate: 4.96,
-  updated_at: 2026-11-30T23:22:57.742Z,
+準備寫入/更新匯率資料 (2026-12-02 01:21): {
+  date: '2026-12-02',
+  last_updated_time: '01:21',
+  timestamp: 1796145693558,
+  buy_rate: 4.846,
+  sell_rate: 5.008,
+  average_rate: 4.93,
+  spot_buy_rate: 4.913,
+  spot_sell_rate: 4.973,
+  spot_average_rate: 4.94,
+  updated_at: 2026-12-01T17:21:33.558Z,
   source: 'bot'
 }
 當日資料 Upsert 寫入成功！
-目前資料庫中有 129 筆記錄。
+目前資料庫中有 130 筆記錄。
 正在從 MongoDB 撈取近 30 天歷史數據...
 成功匯出近 30 天歷史匯率至: /home/runner/work/CNY-Cash-rate/CNY-Cash-rate/data.json
 MongoDB 連線已關閉。
