@@ -1,20 +1,22 @@
 [Scraper] 偵測到 ScraperAPI 金鑰，嘗試透過 ScraperAPI 獲取 100% 同步匯率...
 [Scraper] ScraperAPI 回應狀態碼: 200
-🎉 [Scraper] 成功透過 ScraperAPI 獲取台銀官方匯率: 現金買進=4.827, 現金賣出=4.989, 即期買入=4.894, 即期賣出=4.954
-成功解析台銀最新匯率: 現金買進=4.827, 現金賣出=4.989, 平均值=4.91，來源=bot
+[Scraper] 步驟 1 失敗（遭 WAF 阻擋或非 CSV），嘗試步驟 2: 透過 ScraperAPI 渲染 HTML...
+[Scraper] ScraperAPI HTML 渲染回應狀態碼: 200
+🎉 [Scraper] 成功從 HTML 渲染解析匯率: 現金買進=4.839, 現金賣出=5.001, 即期買入=4.911, 即期賣出=4.961
+成功解析台銀最新匯率: 現金買進=4.839, 現金賣出=5.001, 平均值=4.92，來源=bot
 正在連線至 MongoDB Atlas...
 確保建立 date 唯一索引...
-準備寫入/更新匯率資料 (2026-12-22 24:51): {
+準備寫入/更新匯率資料 (2026-12-22 15:31): {
   date: '2026-12-22',
-  last_updated_time: '24:51',
-  timestamp: 1797871904099,
-  buy_rate: 4.827,
-  sell_rate: 4.989,
-  average_rate: 4.91,
-  spot_buy_rate: 4.894,
-  spot_sell_rate: 4.954,
-  spot_average_rate: 4.92,
-  updated_at: 2026-12-21T16:51:44.099Z,
+  last_updated_time: '15:31',
+  timestamp: 1797924670297,
+  buy_rate: 4.839,
+  sell_rate: 5.001,
+  average_rate: 4.92,
+  spot_buy_rate: 4.911,
+  spot_sell_rate: 4.961,
+  spot_average_rate: 4.94,
+  updated_at: 2026-12-22T07:31:10.297Z,
   source: 'bot'
 }
 當日資料 Upsert 寫入成功！
