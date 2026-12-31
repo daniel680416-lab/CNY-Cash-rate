@@ -2,21 +2,21 @@
 [Scraper] ScraperAPI 回應狀態碼: 200
 [Scraper] 步驟 1 失敗（遭 WAF 阻擋或非 CSV），嘗試步驟 2: 透過 ScraperAPI 渲染 HTML...
 [Scraper] ScraperAPI HTML 渲染回應狀態碼: 200
-🎉 [Scraper] 成功從 HTML 渲染解析匯率: 現金買進=4.868, 現金賣出=5.03, 即期買入=4.935, 即期賣出=4.995
-成功解析台銀最新匯率: 現金買進=4.868, 現金賣出=5.03, 平均值=4.95，來源=bot
+🎉 [Scraper] 成功從 HTML 渲染解析匯率: 現金買進=4.871, 現金賣出=5.033, 即期買入=4.943, 即期賣出=4.993
+成功解析台銀最新匯率: 現金買進=4.871, 現金賣出=5.033, 平均值=4.95，來源=bot
 正在連線至 MongoDB Atlas...
 確保建立 date 唯一索引...
-準備寫入/更新匯率資料 (2026-12-31 24:20): {
+準備寫入/更新匯率資料 (2026-12-31 15:56): {
   date: '2026-12-31',
-  last_updated_time: '24:20',
-  timestamp: 1798647653374,
-  buy_rate: 4.868,
-  sell_rate: 5.03,
+  last_updated_time: '15:56',
+  timestamp: 1798703808183,
+  buy_rate: 4.871,
+  sell_rate: 5.033,
   average_rate: 4.95,
-  spot_buy_rate: 4.935,
-  spot_sell_rate: 4.995,
+  spot_buy_rate: 4.943,
+  spot_sell_rate: 4.993,
   spot_average_rate: 4.97,
-  updated_at: 2026-12-30T16:20:53.374Z,
+  updated_at: 2026-12-31T07:56:48.183Z,
   source: 'bot'
 }
 當日資料 Upsert 寫入成功！
