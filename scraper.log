@@ -1,5 +1,5 @@
 [Scraper] 偵測到 ScraperAPI 金鑰，嘗試透過 ScraperAPI 獲取 100% 同步匯率...
-[Scraper] ScraperAPI 回應狀態碼: 200
+[Scraper] ScraperAPI 回應狀態碼: 500
 [Scraper] 步驟 1 失敗（遭 WAF 阻擋或非 CSV），嘗試步驟 2: 透過 ScraperAPI 渲染 HTML...
 [Scraper] ScraperAPI HTML 渲染回應狀態碼: 500
 [Scraper] ScraperAPI 請求失敗: ScraperAPI HTML 渲染失敗，狀態碼: 500，降級使用其他管道...
@@ -10,21 +10,21 @@
 成功解析台銀最新匯率: 現金買進=4.864, 現金賣出=5.026, 平均值=4.95，來源=finmind
 正在連線至 MongoDB Atlas...
 確保建立 date 唯一索引...
-準備寫入/更新匯率資料 (2027-01-01 16:14): {
-  date: '2027-01-01',
-  last_updated_time: '16:14',
-  timestamp: 1798791299896,
+準備寫入/更新匯率資料 (2027-01-02 24:42): {
+  date: '2027-01-02',
+  last_updated_time: '24:42',
+  timestamp: 1798821770543,
   buy_rate: 4.864,
   sell_rate: 5.026,
   average_rate: 4.95,
   spot_buy_rate: 4.936,
   spot_sell_rate: 4.986,
   spot_average_rate: 4.96,
-  updated_at: 2027-01-01T08:14:59.896Z,
+  updated_at: 2027-01-01T16:42:50.543Z,
   source: 'finmind'
 }
 當日資料 Upsert 寫入成功！
-目前資料庫中有 152 筆記錄。
+目前資料庫中有 153 筆記錄。
 正在從 MongoDB 撈取近 30 天歷史數據...
 成功匯出近 30 天歷史匯率至: /home/runner/work/CNY-Cash-rate/CNY-Cash-rate/data.json
 MongoDB 連線已關閉。
